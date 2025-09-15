@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Estudos - Dev Júnior</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Sistema de Estudos</h1>
+            <p>Analista de Desenvolvimento Júnior</p>
+        </div>
+        
+        <div class="grid">
+            <div class="card programming" onclick="openModal('programming')">
+                <h3>
+                    <span><span class="card-icon">💻</span> Fundamentos de Programação</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>Lógica:</strong>
+                    <span>if/else, for/while, variáveis (int, string, bool)</span>
+                </div>
+                <div class="topic">
+                    <strong>POO:</strong>
+                    <span>Classes, objetos, herança, encapsulamento</span>
+                </div>
+                <div class="topic">
+                    <strong>Estruturas:</strong>
+                    <span>Array, Lista, Pilha (LIFO), Fila (FIFO)</span>
+                </div>
+                <div class="topic">
+                    <strong>Algoritmos:</strong>
+                    <span>Busca linear/binária, ordenação básica</span>
+                </div>
+            </div>
+            
+            <div class="card languages" onclick="openModal('languages')">
+                <h3>
+                    <span><span class="card-icon">⚙️</span> Tecnologias</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>Linguagens:</strong>
+                    <span>Sintaxe, tipos de dados, boas práticas</span>
+                </div>
+                <div class="topic">
+                    <strong>Git:</strong>
+                    <span>add, commit, push, pull, branch, merge</span>
+                </div>
+                <div class="topic">
+                    <strong>Frameworks:</strong>
+                    <span>Conhecer os principais da linguagem</span>
+                </div>
+                <div class="topic">
+                    <strong>IDEs:</strong>
+                    <span>VS Code, debug, extensões úteis</span>
+                </div>
+            </div>
+            
+            <div class="card database" onclick="openModal('database')">
+                <h3>
+                    <span><span class="card-icon">🗄️</span> Banco de Dados</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>SQL Básico:</strong>
+                    <span>SELECT, INSERT, UPDATE, DELETE</span>
+                </div>
+                <div class="topic">
+                    <strong>Relacionamentos:</strong>
+                    <span>Primary Key, Foreign Key, INNER JOIN</span>
+                </div>
+                <div class="topic">
+                    <strong>Modelagem:</strong>
+                    <span>Entidades, relacionamentos, normalização</span>
+                </div>
+            </div>
+            
+            <div class="card web" onclick="openModal('web')">
+                <h3>
+                    <span><span class="card-icon">🌐</span> Desenvolvimento Web</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>HTML/CSS:</strong>
+                    <span>Tags semânticas, flexbox, grid, responsivo</span>
+                </div>
+                <div class="topic">
+                    <strong>JavaScript:</strong>
+                    <span>DOM, eventos, fetch API, JSON</span>
+                </div>
+                <div class="topic">
+                    <strong>APIs REST:</strong>
+                    <span>GET, POST, PUT, DELETE, status codes</span>
+                </div>
+            </div>
+            
+            <div class="card methods" onclick="openModal('methods')">
+                <h3>
+                    <span><span class="card-icon">📋</span> Metodologias</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>Scrum:</strong>
+                    <span>Sprint, daily, planning, retrospectiva</span>
+                </div>
+                <div class="topic">
+                    <strong>Testes:</strong>
+                    <span>Unitário, integração, TDD conceitos</span>
+                </div>
+                <div class="topic">
+                    <strong>Clean Code:</strong>
+                    <span>Nomes claros, funções pequenas, legibilidade</span>
+                </div>
+            </div>
+            
+            <div class="card practical" onclick="openModal('practical')">
+                <h3>
+                    <span><span class="card-icon">💡</span> Situações Práticas</span>
+                    <span class="expand-arrow">→</span>
+                </h3>
+                <div class="topic">
+                    <strong>Debugging:</strong>
+                    <span>Console.log, breakpoints, análise de erro</span>
+                </div>
+                <div class="topic">
+                    <strong>Trabalho em Equipe:</strong>
+                    <span>Code review, pair programming, comunicação</span>
+                </div>
+                <div class="topic">
+                    <strong>Aprendizado:</strong>
+                    <span>Documentação, Stack Overflow, cursos</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="quick-ref">
+            <h3>⚡ Referência Rápida</h3>
+            <div class="quick-items">
+                <div class="quick-item">
+                    <strong>String:</strong>
+                    <span>Texto entre aspas: "João Silva"</span>
+                </div>
+                <div class="quick-item">
+                    <strong>Array:</strong>
+                    <span>Lista: [1, 2, 3], frutas[0] = "maçã"</span>
+                </div>
+                <div class="quick-item">
+                    <strong>Big O:</strong>
+                    <span>O(1) constante, O(n) linear, O(n²) quadrático</span>
+                </div>
+                <div class="quick-item">
+                    <strong>HTTP:</strong>
+                    <span>200 OK, 404 Not Found, 500 Server Error</span>
+                </div>
+                <div class="quick-item">
+                    <strong>Git Flow:</strong>
+                    <span>git pull → git add . → git commit -m → git push</span>
+                </div>
+                <div class="quick-item">
+                    <strong>SQL Join:</strong>
+                    <span>SELECT * FROM users u INNER JOIN orders o ON u.id = o.user_id</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            💡 <strong>Dica:</strong> Clique nos cards para ver conteúdo detalhado com exemplos práticos!
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="detailModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modalTitle">Detalhes</h2>
+                <button class="close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo será inserido dinamicamente -->
+            </div>
+        </div>
+    </div>
+
+    <button class="back-btn" id="backBtn" onclick="closeModal()">← Voltar</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
